@@ -1,0 +1,19 @@
+{
+  "name": "natural-writing",
+  "description": "Write and edit Turkish and English prose without the usual AI writing patterns",
+  "version": "1.0.0",
+  "author": {
+    "name": "Taha Koçer",
+    "url": "https://github.com/tahaakocer"
+  },
+  "homepage": "https://github.com/tahaakocer/natural-writing",
+  "repository": "https://github.com/tahaakocer/natural-writing",
+  "license": "MIT AND CC-BY-SA-4.0",
+  "keywords": [
+    "writing",
+    "editing",
+    "turkish",
+    "prose",
+    "ai-writing"
+  ]
+}

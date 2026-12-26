@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tahaakocer-plugins",
+  "description": "Claude Code plugins by Taha Koçer",
+  "owner": {
+    "name": "Taha Koçer",
+    "url": "https://github.com/tahaakocer"
+  },
+  "plugins": [
+    {
+      "name": "natural-writing",
+      "source": "./",
+      "description": "Write and edit Turkish and English prose without the usual AI writing patterns",
+      "author": {
+        "name": "Taha Koçer",
+        "url": "https://github.com/tahaakocer"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/tahaakocer/natural-writing"
+    }
+  ]
+}
